@@ -24,3 +24,21 @@ read as endearing in the first second.
 ```sh
 python3 main.py   # writes /output/entry.png
 ```
+
+## Build notes
+
+The picture is drawn by a single linear scene function: background
+wash and bokeh, floor, back yarn balls, sitting body, big front
+ball, head with hand-placed calico patches, then the paws drawn last
+so they rest on top of the ball and read as a hug. Painting order is
+the composition — move a block and the depth changes with it.
+
+Palette: cream calico fur with ginger and dark-brown patches, pastel
+pink / sky blue / butter-yellow yarn, emerald irises, and a pale
+mint-to-sage background with a warm taupe floor. The eyes are scaled
+1.15x and the blep tongue is kept small and centred so the face reads
+clearly at thumbnail size.
+
+Verification: run `python3 -S -P main.py` and hash the output; the
+sha256 of `/output/entry.png` is stable across runs because every
+random choice is seeded and the PNG writer embeds no timestamps.
